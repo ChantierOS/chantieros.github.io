@@ -46,12 +46,12 @@
           "offerCount": "4",
           "availability": "https://schema.org/InStock"
         },
-        "publisher": { "@type": "Organization", "name": "iD01t Productions", "url": "https://itechmobile.site" }
+        "publisher": { "@type": "Organization", "name": "iD01t Productions", "url": "https://id01t.pages.dev" }
       },
       {
         "@type": "Organization",
         "name": "iD01t Productions",
-        "url": "https://itechmobile.site",
+        "url": "https://id01t.pages.dev",
         "email": "itechinfomtl@gmail.com",
         "logo": "https://monchantier.store/img/apple-touch-icon.png",
         "address": { "@type": "PostalAddress", "addressRegion": "QC", "addressCountry": "CA" },
@@ -1114,6 +1114,9 @@
       .footer-bottom p { font-size: 0.72rem; }
     }
 
+    /* --- Téléphones : sans le bouton du haut, le menu reste à l'écran (le bouton du bas dit la même chose) --- */
+    @media (max-width: 460px) { .nav-cta { display: none; } }
+
     /* --- Ultra-small screens (iPhone SE, 375px) --- */
     @media (max-width: 380px) {
       .hero { padding: 90px 0 44px; }
@@ -1941,7 +1944,7 @@
         <h5 data-i18n="foot.contact">Contact</h5>
         <a href="mailto:itechinfomtl@gmail.com">itechinfomtl@gmail.com</a>
         <a href="#contact" data-i18n="foot.audit">Demander un audit</a>
-        <a href="https://itechinfo.site" target="_blank" rel="noopener">itechinfo.site</a>
+        <a href="https://itechinfo.pages.dev" target="_blank" rel="noopener">iTECHINFO</a>
       </div>
     </div>
     <div class="footer-bottom">
